@@ -153,6 +153,9 @@ Flutter/native — **BELUM TERVERIFIKASI**, TODO-ST-2). R2: string `RSA/ECB` per
 - **Histori & rekonsiliasi:** `/api/v1/unified-histories`, `/api/v1/unified-histories/filter`,
   `/api/v2/histories`, `/api/history-filter`, `/api/orders`, `/api/orders/histories`,
   `/api/orders/summary`, `/api/reports/on-demand`, `/api/reports/transactions/job`
+  > ⚠️ **Status verifikasi:** path di atas adalah string statis dari `libapp.so`.
+  > HTTP method, exact HTTPS origin, skema autentikasi/audience, dan schema respons
+  > **belum terverifikasi** dari sumber publik maupun implementasi. Lihat issue #3.
 - **Keuangan:** `/api/v1/finance/balance/{home,multi-wallet,payout,sof}`,
   `/api/v2/finance/balance/home`, `/api/v1/finance/{earning,gopay-limit,pills}`,
   `/api/v1/finance/interests/gptu`

@@ -66,7 +66,7 @@ GoFood ──auth──> goid.gojekapi.com | GoPay ──SSO──> accounts.got
 
 | Prioritas | Endpoint                                                    | Sumber   | Alasan                             |
 | --------- | ----------------------------------------------------------- | -------- | ---------------------------------- |
-| P0        | `/api/v1/unified-histories` + `/filter`                     | GoPay    | Riwayat terpadu (target watcher)   |
+| P0        | `/api/v1/unified-histories` + `/filter`                     | GoPay    | Riwayat terpadu (target watcher) — ⚠️ kontrak belum terverifikasi (issue #3) |
 | P0        | `/api/v1/finance/balance/multi-wallet`                      | GoPay    | Saldo multi-wallet                 |
 | P0        | `/api/transactions/charge/qris-link`, `/api/v1/qris/shared` | GoPay    | QRIS dinamis/link                  |
 | P0        | `wss://gopay-merchant-raccoon.gojekapi.com/api/v1/events`   | GoPay    | Realtime pengganti polling         |
